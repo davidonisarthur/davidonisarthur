@@ -9,7 +9,7 @@
 ## 🛠️ Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ruby,rails,nodejs,nestjs,ts,swift,postgres,docker" alt="Ruby, Ruby on Rails, Node.js, NestJS, TypeScript, Swift, PostgreSQL and Docker" />
+  <img src="https://skillicons.dev/icons?i=ruby,rails,nodejs,nestjs,ts,php,postgres,docker" alt="Ruby, Ruby on Rails, Node.js, NestJS, TypeScript, PHP, PostgreSQL and Docker" />
 </p>
 
 | Area | Technologies |
